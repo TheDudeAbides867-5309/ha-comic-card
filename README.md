@@ -34,7 +34,7 @@ Inspired by [calvin-card-ha](https://github.com/Brianfit/calvin-card-ha) by Bria
 
 ### Manual
 
-1. Download `comic-strip-card.js` from the `dist/` folder
+1. Download `comic-strip-card.js` from the root of this repository
 2. Copy it to `/config/www/` (or any subfolder you like)
 3. Add the resource in **Settings > Dashboards > Resources**:
    - URL: `/local/comic-strip-card.js` (adjust path to where you placed it)
